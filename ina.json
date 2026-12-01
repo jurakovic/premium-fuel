@@ -546,6 +546,7 @@
     "fuel": [
       "1002213",
       "1002498",
+      "1002840",
       "1002835"
     ],
     "services": [
@@ -3548,6 +3549,10 @@
       "1002835"
     ],
     "services": [
+      {
+        "value": "UNP",
+        "label": "Plin u bocama"
+      },
       {
         "value": "Fresh",
         "label": "Fresh Corner"
