@@ -2149,7 +2149,6 @@
       "1002213",
       "1000620",
       "1002498",
-      "1002840",
       "1002835"
     ],
     "services": [
@@ -11174,6 +11173,10 @@
       {
         "value": "Adblue",
         "label": "Ad Blue"
+      },
+      {
+        "value": "Kava",
+        "label": "Kava"
       }
     ],
     "city": "Vela Luka",
